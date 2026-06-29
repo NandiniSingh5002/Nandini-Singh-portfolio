@@ -1,0 +1,114 @@
+[
+{
+"id": "identity",
+"title": "Identity",
+"source": "resume",
+"tags": ["identity", "contact"],
+"content": "Nandini Singh is a final-year B.Tech student specializing in Artificial Intelligence and Data Science at Madhav Institute of Technology and Science (MITS), Gwalior. She is based in Gwalior, Madhya Pradesh, India. She works in English and Hindi. Contact email: [nandinisinghsuryavanshi@gmail.com](mailto:nandinisinghsuryavanshi@gmail.com). Phone: +91 7987022789. GitHub: https://github.com/NandiniSingh5002."
+},
+{
+"id": "professional-summary",
+"title": "Professional Summary",
+"source": "resume",
+"tags": ["summary", "ai", "genai"],
+"content": "Nandini Singh is an aspiring AI Engineer with experience in Generative AI, Natural Language Processing, Deep Learning, Full Stack Development, and Retrieval-Augmented Generation. She develops AI-powered applications using LLMs, FastAPI, MERN Stack, Semantic Search, and modern machine learning frameworks."
+},
+{
+"id": "education-btech",
+"title": "B.Tech Artificial Intelligence and Data Science",
+"source": "resume",
+"tags": ["education", "college"],
+"content": "Nandini Singh is pursuing a Bachelor of Technology in Artificial Intelligence and Data Science at Madhav Institute of Technology and Science (MITS), Gwalior. CGPA: 7.97."
+},
+{
+"id": "education-diploma",
+"title": "Diploma in Computer Science",
+"source": "resume",
+"tags": ["education", "diploma"],
+"content": "Nandini Singh completed a Diploma in Computer Science from Government Women's Polytechnic College, Gwalior, with a CGPA of 8.30."
+},
+{
+"id": "experience-gravit",
+"title": "AI/ML Engineer Intern - Gravit InfoSystems",
+"source": "resume",
+"tags": ["experience", "internship", "ai"],
+"content": "At Gravit InfoSystems Pvt. Ltd., Nandini Singh developed AI-powered applications integrating Gemini LLM for content generation, image enhancement, and video creation. She built a real-time AI proctoring system using FastAPI, WebSockets, OpenCV, and Hugging Face for live cheating detection and face monitoring. She also contributed to a MERN-based matrimony platform featuring JWT authentication, live chat, and AI-driven profile matching."
+},
+{
+"id": "experience-enjay",
+"title": "AI/ML Intern - ENJAY IT Solutions",
+"source": "resume",
+"tags": ["experience", "internship"],
+"content": "At ENJAY IT Solutions Ltd., Nandini Singh worked on applied AI and Machine Learning projects involving data preprocessing, model development, experimentation, and practical implementation of machine learning workflows."
+},
+{
+"id": "skills-ai",
+"title": "AI and Machine Learning Skills",
+"source": "resume",
+"tags": ["skills", "ai", "ml"],
+"content": "Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Prompt Engineering, LSTM Networks, Semantic Search, TensorFlow, spaCy, Transformers, Hugging Face, and FAISS."
+},
+{
+"id": "skills-programming",
+"title": "Programming Languages",
+"source": "resume",
+"tags": ["skills", "programming"],
+"content": "Python, JavaScript, Java, SQL, and C."
+},
+{
+"id": "skills-fullstack",
+"title": "Full Stack Development",
+"source": "resume",
+"tags": ["skills", "mern", "web"],
+"content": "React.js, Node.js, Express.js, MongoDB, FastAPI, REST APIs, HTML, CSS, Bootstrap, Tailwind CSS, jQuery, and PHP."
+},
+{
+"id": "skills-tools",
+"title": "Tools and Technologies",
+"source": "resume",
+"tags": ["skills", "tools"],
+"content": "Git, GitHub, OpenCV, Streamlit, NumPy, Pandas, Gemini API, Postman, MySQL, OOP, DBMS, and Data Structures & Algorithms."
+},
+{
+"id": "project-rag-chatbot",
+"title": "RAG-Based AI Chatbot",
+"source": "resume",
+"tags": ["project", "rag", "llm"],
+"content": "Designed and developed a Retrieval-Augmented Generation chatbot using Python, FAISS, Sentence Transformers, LlamaCpp, and Hugging Face Transformers. Implemented semantic search over custom document collections and built a Streamlit-based user interface for offline question answering."
+},
+{
+"id": "project-music-generation",
+"title": "AI-Based Hybrid Music Composition System",
+"source": "resume",
+"tags": ["project", "deep-learning", "lstm"],
+"content": "Developed an end-to-end deep learning system for melody generation using LSTM neural networks and Librosa. The system processes audio and MIDI datasets to learn musical patterns and generate coherent melodies."
+},
+{
+"id": "project-text-summarization",
+"title": "Text Summarization NLP Tool",
+"source": "resume",
+"tags": ["project", "nlp"],
+"content": "Built an extractive text summarization engine using spaCy and TextRank. Implemented tokenization, lemmatization, named entity recognition, and sentence ranking to generate concise summaries from long documents."
+},
+{
+"id": "project-urbansync",
+"title": "UrbanSync Smart Urban Project Platform",
+"source": "resume",
+"tags": ["project", "web-development"],
+"content": "Developed a centralized platform for urban departments to manage and track civic projects. Built responsive interfaces using HTML, CSS, JavaScript, and jQuery as part of a Smart India Hackathon project."
+},
+{
+"id": "certifications",
+"title": "Certifications",
+"source": "resume",
+"tags": ["certifications"],
+"content": "Big Data Computing (NPTEL), Front End Web Development (IBM SkillsBuild), Data Science and NLP (Infosys), Adobe Hackathon Certificate, and Smart India Hackathon Participation."
+},
+{
+"id": "career-goal",
+"title": "Career Objective",
+"source": "resume",
+"tags": ["career"],
+"content": "Nandini Singh is seeking opportunities as an AI/ML Engineer, Generative AI Engineer, Python Developer, or Software Engineer where she can build impactful AI-driven solutions."
+}
+]

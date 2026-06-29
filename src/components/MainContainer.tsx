@@ -1,0 +1,51 @@
+import { PropsWithChildren, useEffect, useState } from "react";
+import About from "./About";
+import Career from "./Career";
+import Contact from "./Contact";
+import Landing from "./Landing";
+import Navbar from "./Navbar";
+import SocialIcons from "./SocialIcons";
+import WhatIDo from "./WhatIDo";
+import Work from "./Work";
+import TechStackNew from "./TechStackNew";
+import CallToAction from "./CallToAction";
+import FloatingChat from "./FloatingChat";
+import setSplitText from "./utils/splitText";
+
+const MainContainer = ({ children }: PropsWithChildren) => {
+  const [isDesktopView, setIsDesktopView] = useState<boolean>(
+    window.innerWidth > 1024
+  );
+
+  useEffect(() => {
+    const resizeHandler = () => {
+      setSplitText();
+      setIsDesktopView(window.innerWidth > 1024);
+    };
+    resizeHandler();
+    window.addEventListener("resize", resizeHandler);
+    return () => {
+      window.removeEventListener("resize", resizeHandler);
+    };
+  }, [isDesktopView]);
+
+  return (
+    <div className="container-main">
+      <Navbar />
+      <SocialIcons />
+      <Landing>{children}</Landing>
+      <div>
+        <About />
+        <WhatIDo />
+        <Career />
+        <Work />
+        <TechStackNew />
+        <CallToAction />
+        <Contact />
+      </div>
+      <FloatingChat />
+    </div>
+  );
+};
+
+export default MainContainer;
