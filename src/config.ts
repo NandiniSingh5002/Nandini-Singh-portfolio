@@ -153,7 +153,7 @@ export const config = {
     twitter: "",
     facebook: "",
     instagram: "",
-    resume: "/Nandini_Singh_Resume.pdf",
+    resume: "./Nandini_singh_resume2.pdf",
   },
   skills: {
     develop: {

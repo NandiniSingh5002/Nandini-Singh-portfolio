@@ -7,7 +7,7 @@ const __dirname = path.dirname(__filename);
 
 const KNOWLEDGE_JSON_PATH = path.resolve(__dirname, "../data/profile-knowledge.json");
 const KNOWLEDGE_MARKDOWN_PATH = path.resolve(__dirname, "../data/profile-knowledge.md");
-const RESUME_PDF_PATH = path.resolve(__dirname, "../public/Nandini_Singh_Resume.pdf");
+const RESUME_PDF_PATH = path.resolve(__dirname, "../public/Nandini_singh_resume2.pdf");
 const ENABLE_RESUME_KNOWLEDGE = process.env.ENABLE_RESUME_KNOWLEDGE === "true";
 const GROQ_TIMEOUT_MS = Number(process.env.GROQ_TIMEOUT_MS || 5000);
 
@@ -101,7 +101,7 @@ function resumeTextToChunks(text) {
   return splitLongText(cleaned, 650).map((content, index) => ({
     id: `resume-${index + 1}`,
     title: `Resume Chunk ${index + 1}`,
-    source: "Nandini_Singh_Resume.pdf",
+    source: "Nandini_Singh_Resume2.pdf",
     tags: ["resume", "pdf"],
     content,
   }));
